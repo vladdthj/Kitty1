@@ -1,0 +1,62 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Рекомендации Kittygram</title>
+    <link rel="stylesheet" href="{% static 'css/kittygram-theme.css' %}">
+  </head>
+  <body class="kg-home">
+    <main class="kg-shell">
+      <section class="kg-hero">
+        <div class="kg-hero__content">
+          <p class="kg-kicker">Django REST Framework · Docker · API</p>
+          <h1>Рекомендации Kittygram</h1>
+          <p class="kg-lead">
+            Серверная часть Kittygram для сценария «Рекомендации котов»: предпочтения пользователя,
+            персональная выдача, фидбек и история рекомендаций.
+          </p>
+          <div class="kg-actions">
+            <a class="kg-button kg-button--primary" href="/api/docs/">Документация</a>
+            <a class="kg-button" href="/admin/">Админка</a>
+            <a class="kg-button" href="/api/recommendations/">Запросы API</a>
+          </div>
+        </div>
+        <div class="kg-panel" aria-label="API summary">
+          <img
+            class="kg-panel__image"
+            src="/media/cats/ChatGPT_Image_1_%D1%84%D0%B5%D0%B2%D1%80._2026_%D0%B3._18_47_14.png"
+            alt="Кот из Kittygram"
+          >
+          <div class="kg-score">0.850</div>
+          <h2>Оценка рекомендации</h2>
+          <p>Совпали теги, возраст, пол и порода. Фидбек пользователя влияет на следующие выдачи.</p>
+          <dl class="kg-metrics">
+            <div><dt>Модели</dt><dd>4</dd></div>
+            <div><dt>Запросы</dt><dd>8+</dd></div>
+            <div><dt>Тесты</dt><dd>6</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="kg-grid" aria-label="Feature cards">
+        <article>
+          <span>01</span>
+          <h2>Предпочтения</h2>
+          <p>Пользователь задает теги, возраст, пол, породу и активность профиля.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Рекомендации</h2>
+          <p>Сервис считает score и возвращает объяснения, почему кот попал в выдачу.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Фидбек</h2>
+          <p>Реакции «нравится», «не нравится» и «скрыть» сохраняются и меняют поведение следующей рекомендации.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

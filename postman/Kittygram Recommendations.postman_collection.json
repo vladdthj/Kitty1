@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Kittygram Recommendations",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "base_url", "value": "http://127.0.0.1:8000"},
+    {"key": "log_id", "value": "1"}
+  ],
+  "item": [
+    {
+      "name": "Tags list",
+      "request": {"method": "GET", "url": "{{base_url}}/api/tags/"}
+    },
+    {
+      "name": "Cats list",
+      "request": {"method": "GET", "url": "{{base_url}}/api/cats/"}
+    },
+    {
+      "name": "Create cat",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": "{{base_url}}/api/cats/",
+        "body": {"mode": "raw", "raw": "{\"name\":\"Муся\",\"age_months\":18,\"sex\":\"female\",\"breed\":\"Сибирская\",\"tag_ids\":[1]}"}
+      }
+    },
+    {
+      "name": "Get preferences",
+      "request": {"method": "GET", "url": "{{base_url}}/api/preferences/me/"}
+    },
+    {
+      "name": "Update preferences",
+      "request": {
+        "method": "PATCH",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": "{{base_url}}/api/preferences/me/",
+        "body": {"mode": "raw", "raw": "{\"preferred_tag_ids\":[1],\"min_age_months\":6,\"max_age_months\":48,\"sex\":\"female\",\"is_active\":true}"}
+      }
+    },
+    {
+      "name": "Get recommendations",
+      "request": {"method": "GET", "url": "{{base_url}}/api/recommendations/?limit=5&min_score=0.5"}
+    },
+    {
+      "name": "Create feedback",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": "{{base_url}}/api/recommendations/feedback/",
+        "body": {"mode": "raw", "raw": "{\"log\":{{log_id}},\"feedback_type\":\"like\",\"comment\":\"Подходит\"}"}
+      }
+    },
+    {
+      "name": "History list",
+      "request": {"method": "GET", "url": "{{base_url}}/api/recommendations/history/"}
+    },
+    {
+      "name": "History detail",
+      "request": {"method": "GET", "url": "{{base_url}}/api/recommendations/history/{{log_id}}/"}
+    },
+    {
+      "name": "Clear history",
+      "request": {"method": "DELETE", "url": "{{base_url}}/api/recommendations/history/clear/"}
+    }
+  ]
+}

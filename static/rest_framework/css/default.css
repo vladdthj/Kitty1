@@ -1,0 +1,282 @@
+body {
+  background: #f6f8fb;
+  color: #1f2933;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.navbar-inverse {
+  min-height: 72px;
+  border: 0;
+  background: #132f37;
+  box-shadow: 0 8px 30px rgba(19, 47, 55, 0.16);
+}
+
+.navbar-inverse .navbar-brand {
+  color: #fff;
+  font-size: 0;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.navbar-inverse .navbar-brand::before {
+  content: "K";
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #f4c16e;
+  color: #132f37;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.navbar-inverse .navbar-brand::after {
+  content: "Запросы Kittygram";
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  color: #d8ebe8;
+  font-weight: 700;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.container {
+  width: min(1180px, calc(100% - 32px));
+  max-width: 1180px;
+}
+
+.breadcrumb {
+  margin-top: 22px;
+  border: 1px solid #d7dde7;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 10px 28px rgba(25, 42, 70, 0.06);
+}
+
+.breadcrumb,
+.breadcrumb a {
+  color: #425466;
+}
+
+.breadcrumb > .active {
+  color: #132f37;
+  font-weight: 800;
+}
+
+#content {
+  padding-bottom: 48px;
+}
+
+.request-info,
+.response-info,
+.well,
+.tab-content,
+pre,
+.form-horizontal,
+.modal-content {
+  border: 1px solid #d7dde7;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(25, 42, 70, 0.06);
+  color: #1f2933;
+}
+
+pre {
+  padding: 18px;
+  color: #1f2933;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3 {
+  color: #132f37;
+  letter-spacing: 0;
+  line-height: 1.18;
+}
+
+p,
+label,
+.help-block,
+.request-info,
+.response-info,
+.form-horizontal {
+  color: #425466;
+}
+
+a {
+  color: #0f766e;
+}
+
+a:hover,
+a:focus {
+  color: #0b615b;
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 800;
+  min-height: 36px;
+}
+
+.btn-primary {
+  border-color: #0f766e;
+  background: #0f766e;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  border-color: #0b615b;
+  background: #0b615b;
+}
+
+.btn-danger {
+  border-color: #e75b4f;
+  background: #e75b4f;
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+  border-color: #c9473e;
+  background: #c9473e;
+}
+
+.prettyprint {
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1f2933;
+}
+
+.nav-tabs > li > a {
+  border-radius: 8px 8px 0 0;
+  color: #425466;
+  font-weight: 800;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  color: #132f37;
+}
+
+.table,
+table {
+  background: #ffffff;
+  color: #1f2933;
+}
+
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tfoot > tr > th {
+  background: #f2f6f9;
+  color: #132f37;
+}
+
+.table > tbody > tr > td,
+.table > tbody > tr > th,
+.table > tfoot > tr > td,
+.table > thead > tr > td {
+  color: #1f2933;
+  line-height: 1.45;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #fafcfd;
+}
+
+input,
+textarea,
+select,
+.form-control {
+  border-radius: 8px;
+  border-color: #cad3df;
+  box-shadow: none;
+  color: #1f2933;
+  min-height: 36px;
+  max-width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+
+textarea.form-control {
+  min-height: 110px;
+  line-height: 1.5;
+}
+
+.dropdown-menu {
+  border: 1px solid #d7dde7;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(25, 42, 70, 0.12);
+}
+
+.dropdown-menu > li > a {
+  color: #1f2933;
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+  background: #eef7f5;
+  color: #0b615b;
+}
+
+@media (max-width: 767px) {
+  .navbar-inverse {
+    min-height: 0;
+  }
+
+  .navbar-inverse .navbar-brand {
+    height: auto;
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .container {
+    width: calc(100% - 20px);
+  }
+
+  .breadcrumb {
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  pre,
+  .request-info,
+  .response-info,
+  .well,
+  .tab-content,
+  .form-horizontal {
+    padding: 14px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}

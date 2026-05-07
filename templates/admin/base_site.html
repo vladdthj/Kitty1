@@ -1,0 +1,28 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | Kittygram Admin{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'css/kittygram-theme.css' %}">
+{% endblock %}
+
+{% block branding %}
+<div class="kg-brand">
+  <a href="{% url 'admin:index' %}" class="kg-brand__mark" aria-label="Kittygram admin home">K</a>
+  <div>
+    <h1 id="site-name"><a href="{% url 'admin:index' %}">Kittygram</a></h1>
+    <p class="kg-brand__subtitle">Сервер рекомендаций</p>
+  </div>
+</div>
+{% endblock %}
+
+{% block nav-global %}
+<nav class="kg-admin-links" aria-label="Project links">
+  <a href="{% url 'home' %}">Главная</a>
+  <a href="/api/docs/">Документация</a>
+  <a href="/api/redoc/">Справочник</a>
+  <a href="/api/recommendations/">Запросы API</a>
+</nav>
+{% endblock %}
